@@ -9,6 +9,7 @@ include '../config/koneksi.php';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Buat Akun</title>
+    <link rel="stylesheet" href="../assets/style.css">
 </head>
 
 <?php
@@ -48,24 +49,28 @@ include '../config/koneksi.php';
 ?>
 
 <body>
-    <h2>Buat Akun</h2>
+    <div class="akun-container">
+        <div class="akun-card">
+            <h2>Buat Akun</h2>
 
-    <p>Sudah punya akun? <a href="login.php">Login</a></p>
+            <p>Sudah punya akun? <a href="login.php">Login</a></p>
 
-    <form method="POST">
-        <label for="">Username</label>
-        <br>
-        <input type="text" name="nama" required> <br> <br>
+            <form method="POST" class="masuk-akun" action="">
+                <label for="">Username</label>
+                <br>
+                <input type="text" name="nama" required> <br> <br>
 
-        <label for="">Email</label> 
-        <br>
-        <input type="email" name="email" required> <br> <br>
+                <label for="">Email</label> 
+                <br>
+                <input type="email" name="email" required> <br> <br>
 
-        <label for="">Password</label> 
-        <br>
-        <input type="password" name="password" required> <br> <br>
+                <label for="">Password</label> 
+                <br>
+                <input type="password" name="password" required> <br> <br>
 
-        <button type="submit" name="register">Daftar</button>
-    </form>
+                <button type="submit" name="register">Daftar</button>
+            </form>
+        </div>
+    </div>
 </body>
 </html>

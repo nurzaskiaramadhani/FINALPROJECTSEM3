@@ -10,6 +10,7 @@ include '../config/koneksi.php';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Target Bacaan</title>
+    <link rel="stylesheet" href="../assets/style.css">
 </head>
 
 <?php
@@ -32,16 +33,20 @@ if(isset($_POST['simpan'])){
 ?>
 
 <body>
-    <h2>Pasang Target Baca Tahunanmu</h2>
+    <div class="target-container">
+        <div class="target-card">
+            <h2>🎯 Pasang Target Baca Tahunanmu</h2>
 
-    <form method="POST" action="">
-        <label for="">Target</label> 
-        <br>
+            <p>Berapa buku yang ingin kamu baca dalam setahun ini?</p>
 
-        <input type="text" name="target" min="1" required>
-        <br> <br>
+            <form method="POST" action="">
+                <label for="">Target</label> 
 
-        <button type="submit" name="simpan">Simpan</button>
-    </form>
+                <input type="number" name="target" min="1" required>
+
+                <button type="submit" name="simpan">Simpan</button>
+            </form>
+        </div>
+    </div>
 </body>
 </html>

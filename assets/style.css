@@ -84,7 +84,8 @@ h2{
 }
 
 .progres{
-    width: 700px;
+    width: 80%;
+    max-width: 700px;
     height: 35px;
     background: #DCEBFF;
     border-radius: 999px;
@@ -163,12 +164,16 @@ h2{
 }
 
 .cariBuku button{
-    background:#1e3764;
+    background: #677387;
     color:white;
     border:none;
     border-radius:999px;
     padding:12px 20px;
     cursor:pointer;
+}
+
+.cariBuku button:hover{
+    background: #4a5261;
 }
 
 .container{
@@ -221,7 +226,7 @@ h2{
 }
 
 .tombol-edit{
-    background:#1e3764;
+    background:#4F8EF7;
     color:white;
     text-decoration:none;
     padding:4px 8px;
@@ -229,7 +234,7 @@ h2{
 }
 
 .tombol-hapus{
-    background:#1e3764;
+    background:#EF4444;
     color:white;
     text-decoration:none;
     padding:4px 8px;
@@ -296,17 +301,13 @@ h2{
     padding:12px 30px;
     border:none;
     border-radius:12px;
-    background: linear-gradient(
-        90deg,
-        #1B263B,
-        #4F8EF7);
+    background: #677387;
     color:white;
-    font-weight:600;
     cursor:pointer;
 }
 
 .tambah-buku button:hover{
-    background:#2f3641;
+    background:#4a5261;
 }
 
 .bulanList{
@@ -376,7 +377,7 @@ h2{
 
 .receipt-container{
     width: 80%;
-    max-width: 300px;
+    max-width: 400px;
     margin: 40px auto;
     padding: 35px;
     background: white;
@@ -479,15 +480,149 @@ h2{
     padding:12px 30px;
     border:none;
     border-radius:12px;
-    background: linear-gradient(
-        90deg,
-        #1B263B,
-        #4F8EF7);
+    background: #677387;
     color:white;
-    font-weight:600;
     cursor:pointer;
 }
 
 .edit-buku button:hover{
-    background:#2f3641;
+    background:#4a5261;
+}
+
+.akun-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.akun-card{
+    width:400px;
+    background:#FFFFFF;
+    padding:35px;
+    border-radius:24px;
+    box-shadow:
+    0 8px 25px rgba(27,38,59,0.08);
+}
+
+.akun-card h2{
+    text-align:center;
+    color:#1B263B;
+    margin-bottom:20px;
+}
+
+.akun-card p{
+    text-align:center;
+    color:#233349;
+    margin-bottom:25px;
+}
+
+.akun-card a{
+    color:#4F8EF7;
+    text-decoration: underline;
+}
+
+.masuk-akun label{
+    display:block;
+    color:#1B263B;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.masuk-akun input[type="text"],
+.masuk-akun input[type="email"],
+.masuk-akun input[type="password"]{
+    width:100%;
+    padding:12px;
+    box-sizing:border-box;
+    border:1px solid #2f3641;
+    border-radius:12px;
+}
+
+.masuk-akun input:focus{
+    outline:none;
+    border-color:#2f3641;
+    box-shadow:
+    0 0 0 3px rgba(79,142,247,0.15);
+}
+
+.masuk-akun button{
+    display:block;
+    margin:15px auto 0;
+    padding:12px 30px;
+    border:none;
+    border-radius:12px;
+    background: #677387;
+    color:white;
+    cursor:pointer;
+    font-size: 14px;
+}
+
+.masuk-akun button:hover{
+    background:#4a5261;
+}
+
+.target-container{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.target-card{
+    width:450px;
+    background:#FFFFFF;
+    padding:35px;
+    border-radius:24px;
+    text-align:center;
+    box-shadow:
+    0 8px 25px rgba(27,38,59,0.08);
+}
+
+.target-card h2{
+    text-align:center;
+    color:#1B263B;
+    font-size: 28px;
+    margin-bottom:10px;
+}
+
+.target-card p{
+    color:#223c60;
+    margin-bottom:25px;
+}
+
+.target-card form{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin-top:40px;
+}
+
+.target-card label{
+    color:#1B263B;
+    font-weight:600;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.target-card input[type="number"]{
+    width:100px;
+    padding:8px 10px;
+    border: 1px solid #1f2a38;
+    border-radius:12px;
+    box-sizing:border-box;
+    font-size:12px;
+}
+
+.target-card button{
+    padding:8px 10px;
+    border:none;
+    border-radius:12px;
+    background: #677387;
+    color:white;
+    cursor:pointer;
+}
+
+.target-card button:hover{
+    background:#4a5261;
 }

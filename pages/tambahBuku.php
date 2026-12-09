@@ -52,14 +52,6 @@ $currentPage = 'tambah';
 </head>
 <body>
 
-    <div class="hero">
-        <h2>Tambah Buku</h2>
-
-        <p>
-            Ada buku baru nih...
-        </p>
-    </div>
-
     <div class="navbar">
         <ul>
             <li><a href="dashboard.php">Beranda</a></li>

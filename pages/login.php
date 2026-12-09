@@ -9,6 +9,7 @@ include '../config/koneksi.php';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
+    <link rel="stylesheet" href="../assets/style.css">
 </head>
 
 <?php
@@ -21,7 +22,7 @@ if(isset($_POST['login'])){
     $query = mysqli_query(
         $conn,
         "SELECT * FROM users
-         WHERE email='$email'"
+        WHERE email='$email'"
     );
 
     $user = mysqli_fetch_assoc($query);
@@ -49,20 +50,28 @@ if(isset($_POST['login'])){
 ?>
 
 <body>
-    <form method="POST" action="">
-        <label for="">Username</label> 
-        <br>
-        <input type="text" name="nama" required> <br> <br>
+    <div class="akun-container">
+        <div class="akun-card">
+            <h2>Login</h2>
 
-        <label for="">Email</label> 
-        <br>
-        <input type="email" name="email" required> <br> <br>
+            <p>Belum punya akun? <a href="register.php">Buat Akun</a></p>
 
-        <label for="">Password</label> 
-        <br>
-        <input type="password" name="password" required> <br> <br>
+            <form method="POST" class="masuk-akun" action="">
+                <label for="">Username</label> 
+                <br>
+                <input type="text" name="nama" required> <br> <br>
 
-        <button type="submit" name="login">Login</button>
-    </form>
+                <label for="">Email</label> 
+                <br>
+                <input type="email" name="email" required> <br> <br>
+
+                <label for="">Password</label> 
+                <br>
+                <input type="password" name="password" required> <br> <br>
+
+                <button type="submit" name="login">Login</button>
+            </form>
+        </div>
+    </div>
 </body>
 </html>

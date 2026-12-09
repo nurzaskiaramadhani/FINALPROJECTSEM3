@@ -75,7 +75,7 @@ $currentPage = 'dashboard';
 </head>
 <body>
     <div class="hero">
-        <h2>Reading Tracking</h2>
+        <h2>Reading Tracker</h2>
 
         <p>
             Mulai pantau hobi membacamu secara konsisten!
