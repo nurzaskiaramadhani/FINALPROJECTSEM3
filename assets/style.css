@@ -154,13 +154,13 @@ h2{
 #searchInput{
     width: 420px;
     padding: 12px 18px;
-    border: 1.8px solid #DCEBFF;
+    border: 1.8px solid #677387;
     border-radius: 999px;
     outline: none;
 }
 
 #searchInput:focus{
-    border-color:#1e3764;
+    border: 2px solid #4a5261;
 }
 
 .cariBuku button{
