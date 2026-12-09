@@ -30,7 +30,7 @@ $currentPage = 'tracking';
         <h2>Tracking</h2>
 
         <p>
-            Cek bacaanmu perbulan dengan cepat.
+            Cek bacaan perbulan dengan cepat.
         </p>
     </div>
 
