@@ -33,7 +33,7 @@ $cek = mysqli_query(
     );
 
 if(mysqli_num_rows($cek) > 0){
-    echo "Email sudah digunakan!";
+    echo "<script> alert('Email sudah digunakan!'); window.location.href='tambahUser.php'; </script>";
 }else{
     mysqli_query(
         $conn,
@@ -67,8 +67,10 @@ if(mysqli_num_rows($cek) > 0){
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tambah User</title>
+    <link rel="stylesheet" href="../assets/adminStyle.css">
 </head>
 <body>
+    
     <div class="navbar-admin">
         <ul>
             <li><a href="dashboardAdmin.php" class="<?php echo ($currentPage == 'dashboardAdmin') ? 'active' : ''; ?>">Beranda</a></li>
@@ -77,36 +79,45 @@ if(mysqli_num_rows($cek) > 0){
         </ul>
     </div>
 
-    <form method="POST">
+    <div class="admin-form">
+        <h2>Tambah User</h2>
 
-        <label>Nama</label>
-        <input type="text" name="nama" required>
+        <p class="admin-subtitle">
+            Tambahkan akun pengguna baru ke sistem.
+        </p>
 
-        <label>Email</label>
-        <input type="email" name="email" required>
+        <form method="POST">
 
-        <label>Password</label>
-        <input type="password" name="password" required>
+            <label>Nama</label>
+            <input type="text" name="nama" required>
 
-        <label>Target Bacaan</label>
-        <input type="number" name="target">
+            <label>Email</label>
+            <input type="email" name="email" required>
 
-        <label>Role</label>
+            <label>Password</label>
+            <input type="password" name="password" required>
 
-        <select name="role">
-            <option value="user">
-                User
-            </option>
+            <label>Target Bacaan</label>
+            <input type="number" name="target">
 
-            <option value="admin">
-                Admin
-            </option>
-        </select>
+            <label>Role</label>
 
-        <button type="submit" name="simpan">
-            Simpan
-        </button>
+            <select name="role">
+                <option value="user">
+                    User
+                </option>
 
-    </form>
+                <option value="admin">
+                    Admin
+                </option>
+            </select>
+
+            <button type="submit" name="simpan">
+                Simpan
+            </button>
+
+        </form>
+    </div>
+
 </body>
 </html>

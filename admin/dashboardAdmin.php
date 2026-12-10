@@ -27,6 +27,7 @@ $currentPage = 'dashboardAdmin';
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="../assets/adminStyle.css">
 </head>
 <body>
     <h1>Dashboard Admin</h1>
@@ -39,45 +40,39 @@ $currentPage = 'dashboardAdmin';
         </ul>
     </div>
 
-    <a href="tambahUser.php">Tambah User</a>
-
-    <table>
-        <thead>
-            <tr>
-                <th>ID User</th>
-                <th>Nama</th>
-                <th>Email</th>
-                <th>Target Bacaan</th>
-                <th>Total Buku</th>
-                <th>Kelola</th>
-            </tr>
-        </thead>
-        <tbody>
-            <?php while ($row = mysqli_fetch_assoc($query)) { ?>
+    <div class="tabel-container">
+        <table>
+            <thead>
                 <tr>
-                    <td><?php echo $row['id_user']; ?></td>
-                    <td><?php echo $row['nama']; ?></td>
-                    <td><?php echo $row['email']; ?></td>
-                    <td><?php echo $row['target_bacaan']; ?></td>
-                    <td><?php echo $row['total_buku']; ?></td>
-                    <td>
-
-                        <a href="editUser.php?id=<?php echo $row['id_user']; ?>" class="tombol-edit">
-                            Edit
-                        </a>
-
-                        |
-
-                        <a href="hapusUser.php?id=<?php echo $row['id_user']; ?>" onclick="return confirm('Yakin ingin menghapus user ini?')" class="tombol-hapus">
-                            Hapus
-                        </a>
-
-                    </td>
+                    <th>ID</th>
+                    <th>Nama</th>
+                    <th>Email</th>
+                    <th>Target Bacaan</th>
+                    <th>Total Buku</th>
+                    <th>Kelola</th>
                 </tr>
-            <?php } ?>
-        </tbody>
-    </table>
+            </thead>
+            <tbody>
+                <?php while ($row = mysqli_fetch_assoc($query)) { ?>
+                    <tr>
+                        <td><?php echo $row['id_user']; ?></td>
+                        <td><?php echo $row['nama']; ?></td>
+                        <td><?php echo $row['email']; ?></td>
+                        <td><?php echo $row['target_bacaan']; ?></td>
+                        <td><?php echo $row['total_buku']; ?></td>
+                        <td class="tombol-kelola">
+                            <a href="editUser.php?id=<?php echo $row['id_user']; ?>" class="tombol-edit">
+                                Edit
+                            </a>
 
-    <a href="../pages/logout.php">Logout</a>
+                            <a href="hapusUser.php?id=<?php echo $row['id_user']; ?>" onclick="return confirm('Yakin ingin menghapus user ini?')" class="tombol-hapus">
+                                Hapus
+                            </a>
+                        </td>
+                    </tr>
+                <?php } ?>
+            </tbody>
+        </table>
+    </div>
 </body>
 </html>

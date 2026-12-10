@@ -54,34 +54,34 @@ if(isset($_POST['update'])){
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit user</title>
+    <link rel="stylesheet" href="../assets/adminStyle.css">
 </head>
 <body>
-    <form method="POST">
+    <div class="admin-form">
+        <h2>Edit User</h2>
 
-        <label>Nama</label>
-        <input type="text" name="nama" value="<?php echo $user['nama']; ?>" required>
+        <form method="POST" action="">
+            <label for="">Nama</label>
+            <input type="text" name="nama" value="<?php echo $user['nama']; ?>" required>
+            <br>
 
-        <label>Email</label>
-        <input type="email" name="email" value="<?php echo $user['email']; ?>" required>
+            <label>Email</label>
+            <input type="email" value="<?php echo $user['email']; ?>" readonly>
+            <br>
 
-        <label>Target Bacaan</label>
-        <input type="number" name="target" value="<?php echo $user['target_bacaan']; ?>" required>
+            <label for="">Target Bacaan</label>
+            <input type="number" name="target" value="<?php echo $user['target_bacaan']; ?>" readonly>
+            <br>
 
-        <label>Role</label>
-        <select name="role">
-            <option value="user" <?php if($user['role']=='user') echo 'selected'; ?>>
-                User
-            </option>
+            <label for="">Role</label>
+            <select name="role" required>
+                <option value="user" <?php echo ($user['role'] == 'user') ? 'selected' : ''; ?>>User</option>
+                <option value="admin" <?php echo ($user['role'] == 'admin') ? 'selected' : ''; ?>>Admin</option>
+            </select>
+            <br>
 
-            <option value="admin" <?php if($user['role']=='admin') echo 'selected'; ?>>
-                Admin
-            </option>
-        </select>
-
-        <button type="submit" name="update">
-            Simpan
-        </button>
-
-    </form>
+            <button type="submit" name="update">Update</button>
+    </div>
+    
 </body>
 </html>
