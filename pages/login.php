@@ -35,12 +35,20 @@ if(isset($_POST['login'])){
         $_SESSION['nama'] =
         $user['nama'];
 
-        if($user['target_bacaan'] == 0){
-            header("Location: setTarget.php");
-        } else{
-            header("Location: dashboard.php");
+        $_SESSION['role'] =
+        $user['role'];
+
+        if($user['role'] == 'admin') {
+            header("Location: ../admin/dashboardAdmin.php");
             exit();
-        }  
+        } else{
+            if($user['target_bacaan'] == 0){
+                header("Location: setTarget.php");
+            } else{
+                header("Location: dashboard.php");
+                exit();
+            }  
+        }
 
     }else{
 

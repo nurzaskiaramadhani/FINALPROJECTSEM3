@@ -37,9 +37,9 @@ include '../config/koneksi.php';
             mysqli_query(
                 $conn,
                 "INSERT INTO users
-                (nama,email,password)
+                (nama, email, password, role)
                 VALUES
-                ('$nama','$email','$password')"
+                ('$nama','$email','$password', 'user')"
             );
 
             header("Location: login.php");
