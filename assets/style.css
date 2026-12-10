@@ -30,6 +30,7 @@ h2{
     border-radius: 999px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.08);
     z-index: 1000;
+    justify-content: space-between;
 }
 
 .navbar ul{
@@ -632,4 +633,145 @@ h2{
 
 .target-card button:hover{
     background:#4a5261;
+}
+
+/* TABLET */
+
+@media (max-width:768px){
+
+    .navbar{
+        width:90%;
+        padding:15px;
+    }
+
+    .navbar ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:10px;
+    }
+
+    .hero{
+        width:90%;
+        margin:auto;
+    }
+
+    .hero h3{
+        font-size:20px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .cariBuku{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    #searchInput{
+        width:100%;
+        max-width:400px;
+    }
+
+    .bookcard{
+        width:90%;
+        max-width:320px;
+    }
+
+    .tambah-buku,
+    .edit-buku,
+    .akun-card,
+    .target-card{
+        width:90%;
+    }
+
+    .receipt-container{
+        width:60%;
+    }
+
+    .target-card form{
+        flex-direction:column;
+        gap:15px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width:480px){
+
+    h2{
+        font-size:24px;
+    }
+
+    .navbar{
+        width:90%;
+        padding:12px;
+        border-radius:20px;
+    }
+
+    .navbar ul{
+        flex-direction: flex;
+        align-items:center;
+        gap:8px;
+    }
+
+    .navbar a{
+        padding:8px 12px;
+        font-size:14px;
+    }
+
+    .hero h3{
+        font-size:18px;
+    }
+
+    .hero p{
+        font-size:14px;
+    }
+
+    .stat-card{
+        width:90%;
+        min-width:auto;
+    }
+
+    .stat-card h3{
+        font-size:28px;
+    }
+
+    #searchInput{
+        width:90%;
+    }
+
+    .book-action{
+        flex-direction:column;
+        gap:8px;
+    }
+
+    .tambah-buku,
+    .edit-buku,
+    .akun-card,
+    .target-card{
+        width:70%;
+    }
+
+    .bookcard{
+        width:90%;
+        max-width:280px;
+    }
+
+    .detail-title h2{
+        font-size:22px;
+    }
+
+    .detail-title span{
+        font-size:24px;
+    }
+
+    .target-card{
+        padding:25px;
+    }
+
+    .target-card form{
+        flex-direction:column;
+    }
 }
